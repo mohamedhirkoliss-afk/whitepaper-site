@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedhirkoliss-afk.github.io/whitepaper-site/sitemap.xml
