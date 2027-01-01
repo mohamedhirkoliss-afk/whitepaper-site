@@ -1,6 +1,6 @@
 # WhitePaper (Whitpeper) — Official Website & Downloads
 
-🌐 **Official Website (SEO / Search Indexing):** https://whitpeper-afk.github.io/
+🌐 **Official Website (SEO / Search Indexing):** https://mohamedhirkoliss-afk.github.io/
 
 📥 **Direct Download (Windows 10 / 11):**
 https://github.com/mohamedhirkoliss-afk/whitepaper-site/releases/latest/download/WhitePaper.exe
